@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mareabaja-books.github.io/sitemap.xml
