@@ -1,0 +1,21 @@
+# Marea Baja
+
+> Marea Baja is a pen name for psychological thrillers about houses and the secrets they keep, written in English and Spanish with the help of artificial intelligence. The books are Kindle ebooks on Amazon, included with Kindle+.
+
+## Books
+
+- [What the House Kept](https://www.amazon.com/dp/B0HVM7SQFW): The Clearance Series, Book 1. English domestic psychological thriller. Estate cleaner Wren Calloway inherits a clifftop house in Port Alder, Maine, and $60,000 to clear it room by room in strict order; behind the objects tagged R are sealed letters addressed to her.
+- [Te esperaba](https://www.amazon.es/dp/B0HV5MQX13): Spanish domestic psychological thriller. Inés Varela arrives at Villa Aldama, Cantabria, with a false CV and three prohibitions, nine days before a court hearing on whether 82-year-old Pilar is legally capable.
+
+## Pages
+
+- [Home](https://mareabaja-books.github.io/): both books, the author note and free short stories.
+- [Press kit](https://mareabaja-books.github.io/press.html): covers, blurbs and contact for reviewers.
+- [Sealed letters in a psychological thriller](https://mareabaja-books.github.io/sealed-letters-in-a-thriller.html): essay.
+- [Why a house keeps a secret](https://mareabaja-books.github.io/why-a-house-keeps-a-secret.html): essay.
+- [La casa que guarda secretos](https://mareabaja-books.github.io/casa-que-guarda-secretos.html): ensayo en español.
+- [Lo que no se nombra](https://mareabaja-books.github.io/lo-que-no-se-nombra.html): ensayo en español.
+
+## Contact
+
+- mareabaja.books@gmail.com
